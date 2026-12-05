@@ -1,0 +1,1 @@
+Coloque aqui as fotografias e configure os nomes, a quantidade e as legendas no arquivo .env.

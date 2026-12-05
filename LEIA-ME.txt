@@ -1,0 +1,11 @@
+PARA SIMONE — VERSÃO 4
+
+1. Extraia o ZIP inteiro. Abra o arquivo .env no Bloco de Notas, altere os caminhos das fotos, legendas, capa e carta. FOTOS_QUANTIDADE define o tamanho do álbum (1 a 500). Pode adicionar novas linhas FOTO_21 e LEGENDA_21, etc. Use caminhos relativos com /, não mova o index.html sozinho.
+2. O MP3 enviado por você já está incluído em musica/saturno-bin.mp3. Se quiser trocar a música, altere MUSICA_ARQUIVO no .env.
+3. Execute ABRIR_SITE.bat no Windows após cada alteração no .env. Ele atualiza env-data.js e abre o site. Não precisa instalar programas. Em macOS/Linux, use python3 atualizar_config.py (requer Python 3).
+4. A música começa ao clicar em Começar a surpresa, se MUSICA_INICIAR=true e o arquivo existir. O player no canto inferior controla pausa, reprodução e volume. Se não tocar, clique em ⋯ e escolha um arquivo de áudio no seu computador. A seleção manual vale apenas para aquela sessão. O YouTube é um link externo, não áudio de fundo.
+5. MUSICA_VOLUME aceita 0 a 1. Mantenha o MP3 na pasta para que funcione também no celular de Simone.
+6. A história permanece em config.js. O texto é genérico e pode ser personalizado com os acontecimentos reais do casal.
+7. Para publicar o site, execute ABRIR_SITE.bat primeiro; envie index.html, config.js, env-data.js e as pastas fotos e musica para a hospedagem. Não é necessário enviar .env ou scripts de atualização. Não guarde segredos no .env, pois as configurações são públicas.
+
+O index.html pode ser aberto diretamente após atualizar a configuração. O navegador não lê .env local sozinho.

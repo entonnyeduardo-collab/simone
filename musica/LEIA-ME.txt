@@ -1,0 +1,1 @@
+O MP3 enviado já está nesta pasta. Para trocar a trilha, altere MUSICA_ARQUIVO no .env.
